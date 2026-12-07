@@ -1,0 +1,12 @@
+# Ignore dependencies
+node_modules/
+package-lock.json
+
+# Ignore environment files
+.env
+.env.local
+
+# Ignore build output
+dist/
+build/
+*.log
